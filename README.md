@@ -103,7 +103,6 @@ The collaborative code is in a private repository. I am happy to talk through th
 - [datafest-2026](https://github.com/kalebcoleman/datafest-2026): my team's ASA DataFest project on patient journeys and healthcare utilization.
 - [halma-ai](https://github.com/kalebcoleman/halma-ai): Halma game AI using iterative-deepening minimax with alpha-beta pruning.
 - [ImageReconstruction](https://github.com/kalebcoleman/ImageReconstruction): older CS 472 coursework with DDPM diffusion models on MNIST and CIFAR-10 and autoencoder baselines.
-- [ai-multitool-assistant](https://github.com/kalebcoleman/ai-multitool-assistant): Django REST and React assistant with a ReAct agent on Google Gemini via LlamaIndex.
 - [nau-course-scraping](https://github.com/kalebcoleman/nau-course-scraping): Selenium scraper for the NAU course catalog with an AI and ethics curriculum analysis.
 
 </details>
